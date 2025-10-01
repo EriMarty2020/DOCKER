@@ -1,0 +1,16 @@
+version: "3.8"
+services:
+  app-practica:
+    build:
+      context: '.'
+      dockerfile: 'Dockerfile'
+    image: img-practica
+    ports:
+      - "8080:3000"
+    volumes:
+      - vol-practica:/volumen
+    environment:
+      - VOLUME_PATH=/volumen
+
+volumes:
+  vol-practica:
